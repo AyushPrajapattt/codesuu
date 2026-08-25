@@ -298,7 +298,7 @@ AI moderation features additionally require the relevant AI API configuration.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/codesuu.git
+git clone https://github.com/AyushPrajapattt/codesuu.git
 cd codesuu
 ```
 
