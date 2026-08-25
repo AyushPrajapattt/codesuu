@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="codesuu-shell" x1="28" y1="50" x2="218" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#193e74" />
+      <stop offset="0.45" stop-color="#1f6d85" />
+      <stop offset="1" stop-color="#44c49f" />
+    </linearGradient>
+    <linearGradient id="codesuu-ribbon" x1="111" y1="214" x2="250" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20437a" />
+      <stop offset="0.38" stop-color="#2aa08c" />
+      <stop offset="1" stop-color="#58cb8a" />
+    </linearGradient>
+    <linearGradient id="codesuu-code" x1="72" y1="92" x2="186" y2="152" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#48c39f" />
+      <stop offset="1" stop-color="#203f76" />
+    </linearGradient>
+  </defs>
+
+  <path d="M104 40C72 40 43 58 29 89C15 120 19 157 39 183C59 208 91 220 124 214C135 212 145 208 155 202" stroke="url(#codesuu-shell)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 183C69 165 99 166 124 184C137 193 148 204 162 214" stroke="url(#codesuu-shell)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.94" />
+  <path d="M165 40C194 40 219 57 228 84C237 111 230 139 210 159C193 176 171 185 147 184" stroke="url(#codesuu-shell)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.96" />
+  <path d="M118 214L146 112C154 79 173 54 202 45C223 39 241 43 252 53C262 62 262 76 251 88" stroke="url(#codesuu-ribbon)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M230 83L252 84L252 62" fill="url(#codesuu-ribbon)" />
+  <path d="M96 96L70 123L96 150" stroke="url(#codesuu-code)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M160 96L186 123L160 150" stroke="url(#codesuu-code)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,19 @@
+{
+  "name": "codesuu",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "keywords": [
+    "collaborative-coding",
+    "online-code-editor",
+    "technical-interview",
+    "real-time",
+    "coding-platform"
+  ],
+  "author": "Ayush Prajapat",
+  "license": "MIT",
+  "description": "A real-time collaborative coding and technical interview platform."
+}

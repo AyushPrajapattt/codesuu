@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: all;
+  logs: false;
+}
+
+/* ── Global typography ──────────────────────────────────────────── */
+:root {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace;
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: oklch(var(--b1));
+  color: oklch(var(--bc));
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+/* Code / pre / kbd elements always use mono */
+code, pre, kbd, samp, .font-mono {
+  font-family: var(--font-mono) !important;
+}
+
+/* ── Cursor pointer for buttons ─────────────────────────────────── */
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+/* ── Smooth scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: oklch(var(--bc) / 0.18);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: oklch(var(--bc) / 0.32);
+}
+
+/* ── Selection color ────────────────────────────────────────────── */
+::selection {
+  background: oklch(var(--p) / 0.3);
+}
+
+/* ── Grid background pattern ────────────────────────────────────── */
+.cs-grid-bg {
+  background-image:
+    linear-gradient(oklch(0.6 0.15 270 / 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, oklch(0.6 0.15 270 / 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* ── Floating animation ─────────────────────────────────────────── */
+@keyframes cs-float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-18px); }
+}
+.cs-float {
+  animation: cs-float 6s ease-in-out infinite;
+}
+
+/* ── Slow spin ──────────────────────────────────────────────────── */
+@keyframes cs-spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.cs-spin-slow {
+  animation: cs-spin-slow 12s linear infinite;
+}
+
+/* ── Fade-in on scroll ──────────────────────────────────────────── */
+.cs-fadein {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.cs-fadein--in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Smooth scroll ──────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
